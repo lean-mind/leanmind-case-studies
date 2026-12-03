@@ -4,15 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Del territorio al impacto: un caso de Lean Mind sobre ingeniería y optimización geoespacial. Disponible en español e inglés.">
-  <meta name="theme-color" content="#25292b">
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
   <title>Del territorio al impacto · Lean Mind</title>
   <style>
     :root {
       color-scheme: dark;
-      --background: #25292b;
-      --text: #fbf9f3;
+      --background: #000000;
+      --text: #FFFFFF;
       --muted: #c1ccce;
-      --accent: #9ed6dd;
+      --accent: #16B1B2;
       --border: #84979b;
     }
 
@@ -76,15 +79,22 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
-      padding: 24px 0;
-      border-block: 1px solid var(--border);
+      padding: 24px;
+      border: 1px solid var(--text);
+      border-radius: 8px;
       color: var(--text);
       text-decoration: none;
+      transition: background-color 0.3s, border-color 0.3s;
     }
 
     nav a:hover {
-      color: var(--accent);
+      background-color: var(--accent);
       border-color: var(--accent);
+      color: var(--text);
+    }
+
+    nav a:hover .action {
+      color: var(--text);
     }
 
     .language {
@@ -99,12 +109,21 @@
     .back {
       align-self: flex-start;
       margin-top: 40px;
-      color: var(--accent);
-      text-underline-offset: 4px;
+      padding: 1em 3em;
+      border: 1px solid var(--text);
+      border-radius: 8px;
+      color: var(--text);
+      font-family: "Open Sans", sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background-color 0.3s, border-color 0.3s;
     }
 
     .back:hover {
-      color: var(--text);
+      background-color: var(--accent);
+      border-color: var(--accent);
     }
 
     a:focus-visible {
@@ -115,12 +134,8 @@
     @media (max-width: 480px) {
       nav {
         grid-template-columns: 1fr;
-        gap: 0;
+        gap: 12px;
         margin-top: 36px;
-      }
-
-      nav a + a {
-        border-top: 0;
       }
     }
   </style>

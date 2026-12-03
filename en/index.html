@@ -3,6 +3,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
     <title>From territory to impact | Case study</title>
     <style>
         * {
@@ -15,8 +18,8 @@
 
         body {
             margin: 0;
-            background: #25292b;
-            color: #fbf9f3;
+            background: #000000;
+            color: #FFFFFF;
             font: 17px/1.65 system-ui,sans-serif
         }
 
@@ -29,8 +32,8 @@
             padding: 18px 5%;
             display: flex;
             justify-content: space-between;
-            background: #25292be8;
-            border-bottom: 1px solid #fbf9f315;
+            background: #000000e8;
+            border-bottom: 1px solid #FFFFFF15;
             font-size: 12px;
             letter-spacing: 2px
         }
@@ -39,7 +42,7 @@
             position: fixed;
             top: 0;
             height: 3px;
-            background: #9ed6dd;
+            background: #16B1B2;
             z-index: 8;
             width: 0
         }
@@ -65,7 +68,7 @@
         }
 
         small,.eyebrow {
-            color: #9ed6dd;
+            color: #16B1B2;
             letter-spacing: 3px;
             font-size: 11px;
             text-transform: uppercase;
@@ -91,7 +94,7 @@
 
         .scroll {
             margin-top: 50px;
-            color: #9ed6dd;
+            color: #16B1B2;
             text-decoration: none
         }
 
@@ -130,7 +133,7 @@
         }
 
         .panel {
-            background: #303638;
+            background: #000000;
             border: 1px solid #526064;
             border-radius: 20px;
             overflow: hidden;
@@ -242,7 +245,7 @@
                 top: 58px;
                 height: 42vh;
                 z-index: 2;
-                background: #25292b
+                background: #000000
             }
 
             .panel svg {
@@ -322,7 +325,7 @@
             height: 28px;
             border: 1px solid #769398;
             border-radius: 50%;
-            background: #25292b;
+            background: #000000;
             color: #d1d0cf;
             display: grid;
             place-items: center;
@@ -331,9 +334,9 @@
         }
 
         .step.active:before {
-            background: #9ed6dd;
-            color: #25292b;
-            border-color: #9ed6dd
+            background: #16B1B2;
+            color: #000000;
+            border-color: #16B1B2
         }
 
         .step h2 {
@@ -484,7 +487,7 @@
         }
 
         .panelhead span:last-child {
-            color: #9ed6dd
+            color: #16B1B2
         }
 
         .hero .scroll {
@@ -602,26 +605,26 @@
 
         .source-link {
             display: inline-block;
-            color: #9ed6dd;
+            color: #16B1B2;
             font-size: 12px;
             line-height: 1.5;
             text-underline-offset: 3px
         }
 
         .source-link:hover {
-            color: #fbf9f3
+            color: #FFFFFF
         }
 
         .end p,.end .note {
-            color: #fbf9f3
+            color: #FFFFFF
         }
 
         .end .source-link {
-            color: #fbf9f3
+            color: #FFFFFF
         }
 
         .end .cards div {
-            border-top-color: #9ed6dd
+            border-top-color: #16B1B2
         }
 
         .step:not(.active) {
@@ -634,7 +637,7 @@
 
         .step.active:before {
             background: #3ab2c1;
-            color: #25292b;
+            color: #000000;
             border-color: #3ab2c1
         }
 
@@ -645,14 +648,14 @@
 
         .step:not(.active):before {
             color: #d1d0cf;
-            border-color: #9ed6dd
+            border-color: #16B1B2
         }
 
         .step.active:before {
-            color: #25292b;
-            background: #9ed6dd;
-            border-color: #9ed6dd;
-            box-shadow: 0 0 0 4px #25292b,0 0 0 6px #9ed6dd
+            color: #000000;
+            background: #16B1B2;
+            border-color: #16B1B2;
+            box-shadow: 0 0 0 4px #000000,0 0 0 6px #16B1B2
         }
 
         .steps:before {
@@ -660,7 +663,7 @@
         }
 
         .tags span {
-            color: #fbf9f3;
+            color: #FFFFFF;
             border-color: #84979b
         }
 
@@ -678,7 +681,7 @@
         }
 
         .source-link:hover,.scroll:hover {
-            color: #fbf9f3
+            color: #FFFFFF
         }
 
         a:focus-visible {
@@ -705,7 +708,7 @@
         }
 
         .scene[data-stage="4"] text {
-            fill: #fbf9f3
+            fill: #FFFFFF
         }
 
         @media(prefers-reduced-motion:reduce) {
@@ -819,7 +822,7 @@
             }
 
             .step.active:before {
-                box-shadow: 0 0 0 2px #25292b,0 0 0 4px #9ed6dd
+                box-shadow: 0 0 0 2px #000000,0 0 0 4px #16B1B2
             }
 
             .step small,.end small,.closing small {
@@ -1073,13 +1076,27 @@
         body * {
             font-weight: 400
         }
+/* Align with leanmind.es design tokens: buttons (.button-secondary on dark), brand link. */
+header .brand{color:inherit;text-decoration:none}
+header .brand:hover{color:#16B1B2}
+.hero .scroll,.closing .scroll{display:inline-block;align-self:flex-start;background:transparent;color:#FFFFFF;border:1px solid #FFFFFF;border-radius:8px;padding:1em 3em;font-family:"Open Sans",sans-serif;font-size:15px;font-weight:600;letter-spacing:0;text-transform:uppercase;text-decoration:none;transition:background-color .3s,color .3s,border-color .3s}
+.hero .scroll:hover,.closing .scroll:hover{background-color:#16B1B2;color:#FFFFFF;border-color:#16B1B2}
+header .brand a{color:inherit;text-decoration:none;transition:color .3s}
+header .brand a:hover{color:#16B1B2}
+/* Panel and tags follow leanmind.es: black surfaces, square-ish corners (4px), solid primary badges. */
+.panel{background:#000000;border:1px solid #5D6C6F;border-radius:0}
+.panelhead{border-color:#5D6C6F}
+.tags span{background:#16B1B2;color:#FFFFFF;border:0;border-radius:4px;padding:.25rem .75rem;font-family:"Open Sans",sans-serif;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0}
+body .tags span{font-weight:700}
+
+
     </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
         <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-            <path d="M40 0H0V40" fill="none" stroke="#fbf9f3" opacity=".055"/>
+            <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" opacity=".055"/>
         </pattern>
         <g id="drone" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M-19-15L19 15M19-15L-19 15"/>
@@ -1091,7 +1108,7 @@
         </g>
         <g id="pin">
             <path d="M0 13C-4 7-11-1-11-7a11 11 0 0 1 22 0C11-1 4 7 0 13Z" fill="currentColor"/>
-            <circle cy="-7" r="4" fill="#303638"/>
+            <circle cy="-7" r="4" fill="#000000"/>
         </g>
         <g id="terrain">
             <path d="M15 111L59 42Q73 22 98 37L135 15Q158 3 182 27L256 69Q275 82 250 98L139 150Q121 159 99 150Z" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity=".17"/>
@@ -1104,20 +1121,20 @@
 </svg>
 <div id="progress"></div>
 <header>
-    <span>LEAN MIND / CASE STUDY</span>
+    <span class="brand"><a href="https://leanmind.es/en">LEAN MIND</a> / <a href="https://leanmind.es/en/success-stories">CASE STUDY</a></span>
     <span id="counter">01 — 07</span>
 </header>
 <section class="hero">
     <div class="hero-copy">
         <small>Engineering · Geospatial optimisation</small>
         <h1>
-            From territory<br>to <span style="color:#9ed6dd">impact.</span>
+            From territory<br>to <span style="color:#16B1B2">impact.</span>
         </h1>
         <p>Data. Optimisation. Intelligent decisions.</p>
         <a class="scroll" href="#story">Explore the story ↓</a>
     </div>
     <svg class="hero-art" viewBox="0 0 240 160" role="img" aria-label="Drone flying over terrain">
-        <g color="#9ed6dd">
+        <g color="#16B1B2">
             <ellipse cx="120" cy="121" rx="98" ry="25" fill="currentColor" opacity=".07"/>
             <ellipse cx="120" cy="121" rx="74" ry="18" fill="none" stroke="currentColor" stroke-dasharray="5 5"/>
             <ellipse cx="120" cy="121" rx="40" ry="10" fill="none" stroke="currentColor" opacity=".6"/>
@@ -1198,7 +1215,7 @@
                 <span id="panel-count">01 / 07</span>
             </div>
             <svg viewBox="0 0 640 520" role="img" aria-label="Illustrations of the case study stages">
-                <rect width="640" height="520" fill="#303638"/>
+                <rect width="640" height="520" fill="#000000"/>
                 <rect width="640" height="520" fill="url(#grid)"/>
                 <g class="scene on" data-stage="0">
                     <g transform="translate(40.00 45.33) scale(1.867)">
@@ -1212,7 +1229,7 @@
                             <use href="#pin" x="114" y="159"/>
                         </g>
                         <path class="draw" d="M146 118L65 100M146 118L169 73M146 118L238 132M146 118L114 159" stroke="#c18272" stroke-width="1.3" fill="none"/>
-                        <circle cx="146" cy="118" r="18" fill="#303638" stroke="#c18272" stroke-width="2"/>
+                        <circle cx="146" cy="118" r="18" fill="#000000" stroke="#c18272" stroke-width="2"/>
                         <text x="146" y="125" text-anchor="middle" fill="#c18272" font-size="21" font-weight="bold">?</text>
                     </g>
                 </g>
@@ -1241,7 +1258,7 @@
                         <g stroke="#667b80" stroke-width="1">
                             <path d="M43 40L153 31L251 54L270 155L218 213L103 215L32 157Z M43 40L150 122L251 54M153 31L150 122L270 155M32 157L150 122L218 213M103 215L150 122" fill="none"/>
                         </g>
-                        <g fill="#303638" stroke="#9ed6dd" stroke-width="2">
+                        <g fill="#000000" stroke="#16B1B2" stroke-width="2">
                             <circle cx="43" cy="40" r="7"/>
                             <circle cx="153" cy="31" r="7"/>
                             <circle cx="251" cy="54" r="7"/>
@@ -1254,7 +1271,7 @@
                             <circle cx="150" cy="122" r="54" fill="#3ab2c1" fill-opacity=".12" stroke="#3ab2c1" stroke-dasharray="5 4"/>
                             <circle class="pulse" cx="150" cy="122" r="38" fill="#3ab2c1" fill-opacity=".2"/>
                             <rect x="128" y="100" width="44" height="44" rx="9" fill="#3ab2c1"/>
-                            <path d="M138 122L147 131L163 113" fill="none" stroke="#25292b" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M138 122L147 131L163 113" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
                         </g>
                     </g>
                 </g>
@@ -1269,8 +1286,8 @@
                         <g class="motion rise d3">
                             <path d="M111 111Q103 91 146 90Q175 67 195 104Q215 133 183 151Q174 181 146 167Q111 182 105 145Q92 123 111 111Z" fill="#57b99a" fill-opacity=".4" stroke="#57b99a" stroke-width="2.2"/>
                         </g>
-                        <g color="#fbf9f3" class="motion pop">
-                            <rect x="136" y="114" width="28" height="28" rx="5" fill="#303638" stroke="currentColor"/>
+                        <g color="#FFFFFF" class="motion pop">
+                            <rect x="136" y="114" width="28" height="28" rx="5" fill="#000000" stroke="currentColor"/>
                             <use href="#drone" transform="translate(150 128) scale(.31)"/>
                         </g>
                         <path class="draw" d="M165 119Q187 91 214 76" fill="none" stroke="#659eea" stroke-width="2"/>
@@ -1282,11 +1299,11 @@
                 <g class="scene" data-stage="4">
                     <defs>
                         <marker id="engineering-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                            <path d="M1 1L9 5L1 9" fill="none" stroke="#9ed6dd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M1 1L9 5L1 9" fill="none" stroke="#16B1B2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                         </marker>
                     </defs>
                     <!-- Four equally spaced clockwise connectors, outside the cards. -->
-                    <g fill="none" stroke="#9ed6dd" stroke-width="2.5" stroke-linecap="round" marker-end="url(#engineering-arrow)">
+                    <g fill="none" stroke="#16B1B2" stroke-width="2.5" stroke-linecap="round" marker-end="url(#engineering-arrow)">
                         <path class="draw" d="M405 80 C458 80 500 128 500 195"/>
                         <path class="draw d2" d="M500 325 C500 392 458 440 405 440"/>
                         <path class="draw d3" d="M235 440 C182 440 140 392 140 325"/>
@@ -1296,56 +1313,56 @@
                     <g class="motion pop">
                         <circle cx="320" cy="260" r="68" fill="#3ab2c1" fill-opacity=".10" stroke="#667b80" stroke-width="1.5"/>
                         <circle cx="320" cy="260" r="57" fill="#3ab2c1" fill-opacity=".08" stroke="#3ab2c1" stroke-opacity=".6" stroke-dasharray="4 5"/>
-                        <g transform="translate(320 246)" fill="none" stroke="#9ed6dd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <g transform="translate(320 246)" fill="none" stroke="#16B1B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                             <rect x="-20" y="-20" width="40" height="40" rx="8"/>
                             <path d="M-10 0l7 7 14-16M-10-28v8M10-28v8M-10 20v8M10 20v8M-28-10h8M-28 10h8M20-10h8M20 10h8"/>
                         </g>
-                        <text x="320" y="295" text-anchor="middle" fill="#fbf9f3" font-size="19" font-weight="650">AI</text>
+                        <text x="320" y="295" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="650">AI</text>
                     </g>
                     <!-- Each label has its own reserved area beneath the icon. -->
                     <g transform="translate(320 80)">
                         <g class="motion rise ">
-                            <rect x="-78" y="-54" width="156" height="108" rx="16" fill="#1d5f5f" stroke="#9ed6dd" stroke-width="1.6"/>
+                            <rect x="-78" y="-54" width="156" height="108" rx="16" fill="#1d5f5f" stroke="#16B1B2" stroke-width="1.6"/>
                             <g transform="translate(0 -14)" fill="none" stroke="#b1e4e9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
                                 <rect x="-13" y="-16" width="26" height="32" rx="3"/>
                                 <path d="M-7-8H7M-7 0H7M-7 8H3"/>
                             </g>
-                            <text x="0" y="34" text-anchor="middle" fill="#fbf9f3" font-size="21" font-weight="650">Planning</text>
+                            <text x="0" y="34" text-anchor="middle" fill="#FFFFFF" font-size="21" font-weight="650">Planning</text>
                         </g>
                     </g>
                     <g transform="translate(500 260)">
                         <g class="motion rise d2">
-                            <rect x="-78" y="-54" width="156" height="108" rx="16" fill="#1d5f5f" stroke="#9ed6dd" stroke-width="1.6"/>
+                            <rect x="-78" y="-54" width="156" height="108" rx="16" fill="#1d5f5f" stroke="#16B1B2" stroke-width="1.6"/>
                             <g transform="translate(0 -14)" fill="none" stroke="#b1e4e9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M-8-11L-20 0-8 11M8-11L20 0 8 11M4-16L-4 16"/>
                             </g>
-                            <text x="0" y="34" text-anchor="middle" fill="#fbf9f3" font-size="21" font-weight="650">Build</text>
+                            <text x="0" y="34" text-anchor="middle" fill="#FFFFFF" font-size="21" font-weight="650">Build</text>
                         </g>
                     </g>
                     <g transform="translate(320 440)">
                         <g class="motion rise d3">
-                            <rect x="-78" y="-54" width="156" height="108" rx="16" fill="#1d5f5f" stroke="#9ed6dd" stroke-width="1.6"/>
+                            <rect x="-78" y="-54" width="156" height="108" rx="16" fill="#1d5f5f" stroke="#16B1B2" stroke-width="1.6"/>
                             <g transform="translate(0 -14)" fill="none" stroke="#b1e4e9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M0-17L17-10V1Q17 12 0 20Q-17 12-17 1V-10ZM-8 0l6 6 11-12"/>
                             </g>
-                            <text x="0" y="34" text-anchor="middle" fill="#fbf9f3" font-size="21" font-weight="650">Validation</text>
+                            <text x="0" y="34" text-anchor="middle" fill="#FFFFFF" font-size="21" font-weight="650">Validation</text>
                         </g>
                     </g>
                     <g transform="translate(140 260)">
                         <g class="motion rise d3">
-                            <rect x="-78" y="-54" width="156" height="108" rx="16" fill="#1d5f5f" stroke="#9ed6dd" stroke-width="1.6"/>
+                            <rect x="-78" y="-54" width="156" height="108" rx="16" fill="#1d5f5f" stroke="#16B1B2" stroke-width="1.6"/>
                             <g transform="translate(0 -14)" fill="none" stroke="#b1e4e9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M-17 10v8h34v-8M0 5v-23M-9-9l9-9 9 9"/>
                             </g>
-                            <text x="0" y="34" text-anchor="middle" fill="#fbf9f3" font-size="21" font-weight="650">CI/CD</text>
+                            <text x="0" y="34" text-anchor="middle" fill="#FFFFFF" font-size="21" font-weight="650">CI/CD</text>
                         </g>
                     </g>
                 </g>
                 <g class="scene " data-stage="5">
                     <g transform="translate(40.00 50.00) scale(1.867)">
                         <g class="motion rise">
-                            <rect x="12" y="67" width="92" height="88" rx="14" fill="#9ed6dd" fill-opacity=".12" stroke="#9ed6dd"/>
-                            <path d="M45 95l-14 15 14 15M70 95l14 15-14 15M65 89l-16 42" fill="none" stroke="#9ed6dd" stroke-width="3" stroke-linecap="round"/>
+                            <rect x="12" y="67" width="92" height="88" rx="14" fill="#16B1B2" fill-opacity=".12" stroke="#16B1B2"/>
+                            <path d="M45 95l-14 15 14 15M70 95l14 15-14 15M65 89l-16 42" fill="none" stroke="#16B1B2" stroke-width="3" stroke-linecap="round"/>
                             <text x="58" y="177" text-anchor="middle" font-size="11" fill="#d1d0cf">Implementation</text>
                         </g>
                         <path class="draw" d="M111 111H171l-10-8m10 8l-10 8" fill="none" stroke="#d1d0cf" stroke-width="2"/>
@@ -1388,7 +1405,7 @@
             <a class="source-link" href="https://news.unm.edu/news/unms-volcan-team-makes-history-in-canary-islands" target="_blank" rel="noopener noreferrer">University of New Mexico · VolCAN ↗</a>
         </div>
         <div>
-            <svg viewBox="0 0 64 64" style="color:#9ed6dd" aria-hidden="true">
+            <svg viewBox="0 0 64 64" style="color:#16B1B2" aria-hidden="true">
                 <circle cx="32" cy="28" r="20" fill="none" stroke="currentColor" stroke-width="9" stroke-opacity=".35"/>
                 <circle cx="32" cy="28" r="20" fill="none" stroke="currentColor" stroke-width="2"/>
                 <circle cx="32" cy="28" r="15" fill="none" stroke="currentColor" stroke-width="2"/>
@@ -1408,7 +1425,7 @@
             <a class="source-link" href="https://www.unicef.org/innovation/drones/vanuatu-commercial-contracts-for-vaccine-delivery" target="_blank" rel="noopener noreferrer">UNICEF · Vanuatu ↗</a>
         </div>
         <div>
-            <svg viewBox="0 0 64 64" style="color:#9ed6dd" aria-hidden="true">
+            <svg viewBox="0 0 64 64" style="color:#16B1B2" aria-hidden="true">
                 <use href="#tree" transform="translate(32 28) scale(.95)"/>
                 <use href="#tree" transform="translate(11 39) scale(.5)"/>
                 <use href="#tree" transform="translate(53 39) scale(.5)"/>
@@ -1419,7 +1436,7 @@
             <a class="source-link" href="https://www.dcceew.gov.au/environment/biodiversity/bushfire-recovery/activities-and-outcomes" target="_blank" rel="noopener noreferrer">Australian Government · WWF ↗</a>
         </div>
         <div>
-            <svg viewBox="0 0 64 64" style="color:#9ed6dd" aria-hidden="true">
+            <svg viewBox="0 0 64 64" style="color:#16B1B2" aria-hidden="true">
                 <circle cx="32" cy="32" r="28" fill="currentColor" fill-opacity=".07" stroke="currentColor" stroke-dasharray="3 4"/>
                 <circle cx="32" cy="32" r="19" fill="none" stroke="currentColor" stroke-opacity=".6"/>
                 <use href="#drone" transform="translate(32 32) scale(.5)"/>
@@ -1436,7 +1453,7 @@
     <small>Our capabilities</small>
     <h2>
         We build solutions.<br>
-        <span style="color:#9ed6dd">Not just software.</span>
+        <span style="color:#16B1B2">Not just software.</span>
     </h2>
     <p>Product engineering · GIS · AI · Optimisation</p>
     <a class="scroll" href="#">↑ Back to top</a>
